@@ -1,0 +1,12 @@
+{
+    "npsn":  "40601851",
+    "identity_digits":  10,
+    "login_allowed":  false,
+    "schedule":  "jadwal.json",
+    "edition":  "free",
+    "name":  "UPTD SMA Negeri 1 Pasangkayu",
+    "identity":  "nisn",
+    "schema":  1,
+    "status":  "pending",
+    "logo":  "logo.png"
+}
