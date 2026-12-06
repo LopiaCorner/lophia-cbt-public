@@ -1,0 +1,12 @@
+{
+    "schema":  1,
+    "institutions":  [
+                         {
+                             "edition":  "free",
+                             "status":  "pending",
+                             "name":  "UPTD SMA Negeri 1 Pasangkayu",
+                             "profile":  "40601851/institution.json",
+                             "npsn":  "40601851"
+                         }
+                     ]
+}
