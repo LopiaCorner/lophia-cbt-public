@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "npsn": "P9970396",
+  "name": "PKBM Lophia Cyber School",
+  "edition": "free",
+  "status": "pending",
+  "identity": "nis_or_nisn",
+  "login_allowed": false,
+  "schedule": "jadwal.json",
+  "logo": "logo.png"
+}
