@@ -1,12 +1,19 @@
 {
-    "schema":  1,
-    "institutions":  [
-                         {
-                             "edition":  "free",
-                             "status":  "active",
-                             "name":  "UPTD SMA Negeri 1 Pasangkayu",
-                             "profile":  "40601851/institution.json",
-                             "npsn":  "40601851"
-                         }
-                     ]
+  "schema": 1,
+  "institutions": [
+    {
+      "edition": "free",
+      "status": "active",
+      "name": "UPTD SMA Negeri 1 Pasangkayu",
+      "profile": "40601851/institution.json",
+      "npsn": "40601851"
+    },
+    {
+      "edition": "free",
+      "status": "pending",
+      "name": "PKBM Lophia Cyber School",
+      "profile": "P9970396/institution.json",
+      "npsn": "P9970396"
+    }
+  ]
 }
